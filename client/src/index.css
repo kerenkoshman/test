@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Monday.com Brand Colors */
+  --monday-purple: #6161FF;
+  --monday-dark: #181B34;
+  --monday-green: #00CA72;
+  --monday-yellow: #FFCC00;
+  --monday-red: #FB275D;
+  
+  /* Extended Palette */
+  --monday-purple-light: #8B8BFF;
+  --monday-purple-dark: #4A4ACC;
+  --monday-gray-50: #F7F8F9;
+  --monday-gray-100: #E8EBEF;
+  --monday-gray-200: #D0D4DB;
+  --monday-gray-300: #B8BEC7;
+  --monday-gray-400: #A0A8B3;
+  --monday-gray-500: #88929F;
+  --monday-gray-600: #707C8B;
+  --monday-gray-700: #586677;
+  --monday-gray-800: #405063;
+  --monday-gray-900: #283A4F;
+  
+  /* Status Colors */
+  --status-testing: #FFCC00;
+  --status-deployed: #00CA72;
+  --status-stuck: #FB275D;
+  
+  /* Category Colors */
+  --category-cx: #00CA72;
+  --category-consulting: #FFCC00;
+  --category-legal: #6161FF;
+  --category-marketing: #8B8BFF;
+  --category-cs: #00CA72;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(24, 27, 52, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(24, 27, 52, 0.1), 0 2px 4px -1px rgba(24, 27, 52, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(24, 27, 52, 0.1), 0 4px 6px -2px rgba(24, 27, 52, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(24, 27, 52, 0.1), 0 10px 10px -5px rgba(24, 27, 52, 0.04);
+}
+
+body {
+  font-family: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #F7F8F9 0%, #E8EBEF 100%);
+  color: var(--monday-dark);
+  line-height: 1.6;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--monday-gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--monday-gray-300);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--monday-gray-400);
+}
+

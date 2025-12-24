@@ -1,0 +1,47 @@
+[
+  {
+    "id": "data-1",
+    "name": "Customer Data Layer",
+    "description": "Centralized customer information including profiles, interactions, and preferences.",
+    "category": "customer",
+    "dataType": "structured",
+    "schema": {
+      "customerId": "string",
+      "name": "string",
+      "email": "string",
+      "preferences": "object"
+    },
+    "endpoint": "/api/data/customers",
+    "accessLevel": "restricted",
+    "tags": ["customer", "profiles", "structured"],
+    "usageCount": 89,
+    "adoptionRate": 18,
+    "users": ["user1", "user2", "user3", "user4", "user5"],
+    "createdAt": "2024-01-08T10:00:00.000Z",
+    "updatedAt": "2024-01-23T10:00:00.000Z",
+    "createdBy": "admin"
+  },
+  {
+    "id": "data-2",
+    "name": "Product Analytics Layer",
+    "description": "Real-time product usage metrics and analytics data.",
+    "category": "analytics",
+    "dataType": "time-series",
+    "schema": {
+      "timestamp": "datetime",
+      "eventType": "string",
+      "userId": "string",
+      "metadata": "object"
+    },
+    "endpoint": "/api/data/analytics",
+    "accessLevel": "public",
+    "tags": ["analytics", "metrics", "time-series"],
+    "usageCount": 76,
+    "adoptionRate": 14,
+    "users": ["user1", "user3", "user6", "user7"],
+    "createdAt": "2024-01-09T10:00:00.000Z",
+    "updatedAt": "2024-01-21T16:00:00.000Z",
+    "createdBy": "admin"
+  }
+]
+
